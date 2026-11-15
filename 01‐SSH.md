@@ -62,7 +62,9 @@ sudo firewall-cmd --zone=public --list-services
    ```
 2. **Inicio de sesión remoto:** Conexión exitosa desde MobaXterm con credenciales administrativas.
 
-> **[PEGAR AQUÍ CAPTURA DE CONEXIÓN SSH EXITOSA EN MOBAXTERM]**
+>
+<img width="1024" height="541" alt="image" src="https://github.com/user-attachments/assets/8b00f5a8-d2e4-40df-9fc5-b9020a20e7e0" />
+
 
 ### Plan de Contingencia (Troubleshooting)
 
