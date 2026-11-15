@@ -1,4 +1,4 @@
-# Transferencia Segura de Archivos (FTP - vsftpd)
+# Runbook Técnico: Transferencia Segura de Archivos (FTP - vsftpd)
 
 ## 01 Arquitectura y Requisitos
 
