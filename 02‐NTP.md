@@ -1,4 +1,4 @@
-# Sincronización Horaria Corporativa (Chrony / NTP)
+# Runbook Técnico: Sincronización Horaria Corporativa (Chrony / NTP)
 
 ## 01 Arquitectura y Requisitos
 
