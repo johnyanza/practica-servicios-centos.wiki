@@ -1,4 +1,4 @@
-# Servicio de Administración Remota (SSH)
+# Runbook Técnico:Servicio de Administración Remota (SSH)
 ## 01 Arquitectura y Requisitos
 ### Topología de Red
 El entorno opera bajo virtualización Oracle VM VirtualBox con adaptador en **Modo Puente (Bridge)**, permitiendo comunicación bidireccional directa en la misma subred LAN entre el equipo anfitrión (Windows) y el servidor (CentOS Stream).
