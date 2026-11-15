@@ -1,4 +1,3 @@
-# Práctica 3: La Línea de Comando para Levantar Servicios en Red
 
 **Asignatura:** Sistemas Operativos I (Linux) - NRC 4292 (TICS-00087)  
 **Institución:** Universidad de Cuenca (Campus Balzay)  
