@@ -1,4 +1,4 @@
-# Servidor Web Corporativo (HTTP - Apache)
+# Runbook Técnico: Servidor Web Corporativo (HTTP - Apache)
 
 ## 01 Arquitectura y Requisitos
 
